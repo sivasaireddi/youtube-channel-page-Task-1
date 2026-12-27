@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 
-function Signup() {
+function Signup({ onLoginClick }) {
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
@@ -269,7 +269,15 @@ function Signup() {
           <div className="login-link">
             <p>
               Already have an account?
-              <a href="/login"> Login</a>
+              <a
+  href="#"
+  onClick={(e) => {
+    e.preventDefault();
+    onLoginClick();
+  }}
+>
+  Login
+</a>
             </p>
           </div>
 
