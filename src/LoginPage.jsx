@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 
-function LoginPage() {
+function LoginPage({ onSignupClick }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
@@ -239,7 +239,15 @@ function LoginPage() {
           <div className="signup-link">
             <p>
               Don't have an account?
-              <a href="/register"> Sign Up</a>
+             <a
+  href="#"
+  onClick={(e) => {
+    e.preventDefault();
+    onSignupClick();
+  }}
+>
+  Sign Up
+</a>
             </p>
           </div>
 
