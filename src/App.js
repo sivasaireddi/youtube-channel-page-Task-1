@@ -5,7 +5,7 @@ function App() {
     <div>
       <header style={{
       display:'flex',
-        gap:'20px'
+        gap:'40px'
       }}>
       <img  style={{
          borderRadius:"50%"
@@ -19,7 +19,7 @@ function App() {
           gap:'20px'
         }}
         type='none'>
-          <li>@chaiaurcode</li>
+          <li>venkata siva sai reddy</li>
           <li>285K subscribers</li>
           <li>353 videos</li>
         </ul>
